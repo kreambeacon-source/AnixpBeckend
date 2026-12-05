@@ -68,3 +68,4 @@ async def job_ambil_cookie_dan_ai():
 
 if __name__ == "__main__":
     asyncio.run(job_ambil_cookie_dan_ai())
+    
