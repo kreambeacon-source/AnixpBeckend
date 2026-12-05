@@ -2,7 +2,7 @@ import asyncio
 import os
 from dotenv import load_dotenv
 from playwright.async_api import async_playwright
-from mistralai import Mistral
+from mistralai import MistralClient
 
 # Memuat konfigurasi dari file .env
 load_dotenv()
