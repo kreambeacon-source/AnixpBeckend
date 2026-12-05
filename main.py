@@ -2,7 +2,7 @@ import asyncio
 import os
 from dotenv import load_dotenv
 from playwright.async_api import async_playwright
-from mistralai.client import MistralClient
+from mistralai import Mistral
 
 # Memuat konfigurasi dari file .env
 load_dotenv()
@@ -14,8 +14,8 @@ async def tanya_mistral(prompt_teks):
         print("API Key Mistral tidak ditemukan!")
         return "Error: API Key kosong"
     
-    client = MistralClient(api_key=MISTRAL_KEY)
-    response = client.chat(
+    client = Mistral(api_key=MISTRAL_KEY)
+    response = client.chat.complete(
         model="mistral-small-latest",
         messages=[
             {
